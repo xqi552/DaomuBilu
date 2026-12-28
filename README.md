@@ -1,17 +1,25 @@
 # 盗墓笔录 · DaomuBilu 2.3.2
 
-私有协作仓库。正式游戏由 Godot 4.8 打开，12 墓、7 个结局、18 个原音效，安卓离线单机。
+公开协作仓库，欢迎大家一起完善这款 Godot 4.8 原创安卓离线单机盗墓游戏。当前公开版本为 2.3.2，包含 12 墓、7 个结局、18 个原音效。
 
-- [文本源码审阅快照](AI_SOURCE_REVIEW.md)：DeepSeek 可直接读取核心 GDScript、正式入口与配置。
+- [文本源码审阅快照](AI_SOURCE_REVIEW.md)：核心 GDScript、正式入口与配置，便于 AI 和开发者阅读。
 - [接手说明](HANDOFF.md)：已验收、待测和下一步建议。
-- `DaomuBilu-2.3.2-full.zip.part01` 等分卷：最新完整可编译源码、所有美术音频、工具与验收记录。仅为适配 GitHub 网页上传单文件限制；并未改变源码。
+- `DaomuBilu-2.3.2-full.zip.part01` 至 `part06`：完整可编译源码、全部美术音频、工具与验收记录。
 
 ## 恢复完整工程
 
-在授权的 GitHub 客户端克隆此私有仓库，运行：
+```bash
+git clone https://github.com/xqi552/DaomuBilu.git
+cd DaomuBilu
+python3 restore_project.py
+```
 
-    python3 restore_project.py
+脚本验证各分卷及完整 ZIP 的 SHA-256，解压到 `DaomuBilu_2.3.2/`。使用 Godot 4.8 打开其中的 `project/project.godot`。安卓正式发布签名密钥及密码不在仓库中。
 
-脚本验证每个分卷和完整 ZIP 的 SHA-256，自动解压到 `DaomuBilu_2.3.2/`，打开 `project/project.godot`。不含私钥、签名密码、其他云电脑资料或 APK。
+## 参与开发
 
-DeepSeek 若使用普通聊天网页，私有 GitHub 链接不会自动授予权限。需在支持 GitHub 的编程客户端连接自己的 GitHub 账户或下载并导入文件。
+- 在 [Issues](https://github.com/xqi552/DaomuBilu/issues) 报告问题、提出建议，附上复现步骤和设备环境。
+- Fork 仓库并在独立分支开发，使用 [Pull Requests](https://github.com/xqi552/DaomuBilu/pulls) 提交改进与测试结果，等待维护者审查。
+- 保持固定 ID 与存档兼容，避免加入未经授权的素材、签名密钥或其他敏感信息。
+
+目前完整工程以分卷方式提供；提交代码改动请包括原始文件路径及对应补丁，方便合并。项目授权协议尚未另行公布。

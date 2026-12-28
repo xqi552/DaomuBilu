@@ -1,0 +1,37 @@
+{
+  "version": "2.3.2-lantern",
+  "archive_sha256": "cc2c4a4a3d0cffec83e477b9ca795a00aa9a78dc715939c8b9b075a010f4a17e",
+  "archive_bytes": 95403060,
+  "parts": [
+    {
+      "file": "DaomuBilu-2.3.2-full.zip.part01",
+      "sha256": "487cba83088477ffcc8b1bcba56089ee5a3a4dcf5cb3c62bea9de2e2f0393a20",
+      "bytes": 16777216
+    },
+    {
+      "file": "DaomuBilu-2.3.2-full.zip.part02",
+      "sha256": "6e68ded179a54eaf760c0d96f5e1ac5cae46e37c1555efb36770752501e27257",
+      "bytes": 16777216
+    },
+    {
+      "file": "DaomuBilu-2.3.2-full.zip.part03",
+      "sha256": "6016a333109488457eb9fc2642e97d2430f783c689e4e802b8bc7f97510c6b56",
+      "bytes": 16777216
+    },
+    {
+      "file": "DaomuBilu-2.3.2-full.zip.part04",
+      "sha256": "b019ad97ec1475364cdc701784bdb8b3a3285a44a01067e230a59a313d48e3af",
+      "bytes": 16777216
+    },
+    {
+      "file": "DaomuBilu-2.3.2-full.zip.part05",
+      "sha256": "4bd897d520ad6df8873e2415bebed4874fe05243f926539451500928e0e6a713",
+      "bytes": 16777216
+    },
+    {
+      "file": "DaomuBilu-2.3.2-full.zip.part06",
+      "sha256": "854b8d9d99598dfe1434de03e06d61846194c38007f04ea2f6e7ab8c888312ac",
+      "bytes": 11516980
+    }
+  ]
+}
